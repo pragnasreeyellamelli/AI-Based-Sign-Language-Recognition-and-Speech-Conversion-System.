@@ -1,7 +1,7 @@
 **AI-Based Sign Language Recognition and Speech Conversion System
 Overview**
 
-This project is an AI-based system that recognizes hand gestures of sign language using computer vision and converts them into text and speech in real time. The system helps bridge the communication gap between deaf or mute individuals and people who do not understand sign language.
+🤖This project is an AI-based system that recognizes hand gestures of sign language using computer vision and converts them into text and speech in real time. The system helps bridge the communication gap between deaf or mute individuals and people who do not understand sign language.
 
 **Features**
 
