@@ -1,2 +1,9 @@
-# AI-Based-Sign-Language-Recognition-and-Speech-Conversion-System.
-AI-Based Sign Language Recognition and Speech Conversion System uses computer vision and AI to detect hand gestures and convert them into text and speech in real time. It helps deaf or mute individuals communicate easily by translating sign language into understandable output through an interactive interface.
+AI Sign Language Recognition System
+
+This project detects hand gestures using MediaPipe and converts them into speech.
+
+Technologies used:
+Python
+OpenCV
+MediaPipe
+Text-to-Speech
